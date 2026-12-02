@@ -5,13 +5,13 @@
   },
   "basis": "Published Git ranking snapshots (point-in-time scores and prices)",
   "start_value": 100.0,
-  "final_value": 97.8559,
-  "return_pct": -2.14,
-  "kospi_return_pct": -6.68,
-  "kosdaq_return_pct": 11.1,
+  "final_value": 97.8151,
+  "return_pct": -2.18,
+  "kospi_return_pct": -6.28,
+  "kosdaq_return_pct": 11.77,
   "trades": 5,
-  "stocks": 4418,
-  "generated_at": "2026-12-01",
+  "stocks": 4422,
+  "generated_at": "2026-12-02",
   "equity_curve": [
     {
       "date": "2026-08-05",
@@ -717,10 +717,16 @@
     },
     {
       "date": "2026-12-01",
-      "value": 97.8559,
-      "kospi": 93.3245,
-      "kosdaq": 111.0961
+      "value": 97.813,
+      "kospi": 93.2828,
+      "kosdaq": 111.1283
+    },
+    {
+      "date": "2026-12-02",
+      "value": 97.8151,
+      "kospi": 93.7179,
+      "kosdaq": 111.7699
     }
   ],
-  "snapshots": 118
+  "snapshots": 119
 }
