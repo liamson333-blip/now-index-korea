@@ -11,7 +11,7 @@
   "kosdaq_return_pct": 12.79,
   "trades": 5,
   "stocks": 4429,
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "equity_curve": [
     {
       "date": "2026-08-05",
@@ -786,7 +786,13 @@
       "value": 97.6818,
       "kospi": 92.7694,
       "kosdaq": 112.7941
+    },
+    {
+      "date": "2026-12-13",
+      "value": 97.6818,
+      "kospi": 92.7694,
+      "kosdaq": 112.7941
     }
   ],
-  "snapshots": 129
+  "snapshots": 130
 }
